@@ -1,3 +1,3 @@
-FROM ghcr.io/linuxserver/swag:5.11.0-ls507@sha256:da2dd76d63528ff49cb9a07b3a27fa30ee672a5c35118e8019155354f260a8e2
+FROM ghcr.io/linuxserver/swag:5.12.0-ls508@sha256:803a1e5e622df08b8f16167096e513bd6094d9801664c35b031502b512de3dd7
 LABEL org.opencontainers.image.source=https://github.com/Jgigantino31/SWAG
 RUN apk add --no-cache goaccess libmaxminddb gettext lua5.1 lua5.1-cjson lua-resty-http lua-sec nginx-mod-http-lua
